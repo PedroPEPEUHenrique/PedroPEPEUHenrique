@@ -36,7 +36,7 @@ Dizem que o primeiro `console.log` dele fez o servidor pedir desculpas. Ele não
 
 ## Arsenal
 
-<div align="center">
+
 
 ### Front
 
@@ -54,7 +54,7 @@ Dizem que o primeiro `console.log` dele fez o servidor pedir desculpas. Ele não
 
 <img alt="Docker" src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=white" /> <img alt="Git" src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white" /> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" /> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-000000?style=for-the-badge&logo=githubactions&logoColor=white" /> <img alt="Jenkins" src="https://img.shields.io/badge/Jenkins-000000?style=for-the-badge&logo=jenkins&logoColor=white" /> <img alt="Vercel" src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" /> <img alt="VS Code" src="https://img.shields.io/badge/VS_Code-000000?style=for-the-badge" /> <img alt="Android Studio" src="https://img.shields.io/badge/Android_Studio-000000?style=for-the-badge&logo=androidstudio&logoColor=white" /> <img alt="n8n" src="https://img.shields.io/badge/n8n-000000?style=for-the-badge&logo=n8n&logoColor=white" /> <img alt="Figma" src="https://img.shields.io/badge/Figma-000000?style=for-the-badge&logo=figma&logoColor=white" />
 
-</div>
+
 
 ## O setup de milhões
 
