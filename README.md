@@ -66,6 +66,26 @@ Dizem que o primeiro `console.log` dele fez o servidor pedir desculpas. Ele não
 
 </div>
 
+## Monitoramento 24 horas
+
+<div align="center">
+
+<img width="420" alt="Meme: homem careca parado olhando para uma câmera de segurança, com o mapa de câmeras do lado" src="assets/camera-de-seguranca.png" />
+
+**Eu às 3h da manhã, voltando ao local do deploy para ver se ainda está de pé.**
+
+</div>
+
+## Vida pessoal
+
+<div align="center">
+
+<img width="420" alt="Meme: jogador de basquete chorando abraçado a um videogame" src="assets/abraco-no-console.png" />
+
+**Eu e o videogame, depois de 3 meses dizendo "só mais um commit e eu já jogo".**
+
+</div>
+
 ## Números que assustam o mercado
 
 <div align="center">
