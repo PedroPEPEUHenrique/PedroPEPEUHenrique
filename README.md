@@ -2,7 +2,7 @@
 
 # Pedro Henrique
 
-**Desenvolvedor Full Stack Júnior** no crachá<br>
+**Desenvolvedor Full Stack** no crachá<br>
 **Arquiteto Supremo do Multiverso Distribuído** na minha cabeça
 
 Goiânia, GO (o Vale do Silício do pequi)
