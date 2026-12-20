@@ -2,7 +2,7 @@
 
 # Pedro Henrique
 
-**Desenvolvedor Full Stack Júnior** · Goiânia, GO
+**Desenvolvedor Full Stackr** · Goiânia, GO
 
 <a href="https://pedropepeuhenrique.github.io/portfolio/"><img alt="Portfólio" src="https://img.shields.io/badge/Portfólio-000000?style=for-the-badge" /></a>
 <a href="https://www.linkedin.com/in/pedropepeuhenrique/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge" /></a>
